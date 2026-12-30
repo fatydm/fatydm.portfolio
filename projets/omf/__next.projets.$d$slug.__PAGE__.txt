@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+4:"static/chunks/500-4af1453abe7ff604.js"
+5:"static/chunks/437-f23dc9eb7a9cb829.js"
+6:"static/chunks/app/projets/%5Bslug%5D/page-757f29edc8ffa4eb.js"
+7:I[8500,["500","$4","437","$5","930","$6"],""]
+10:I[8437,["500","$4","437","$5","930","$6"],"Image"]
+11:I[484,[],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[484,[],"$15"]
+17:"MetadataBoundary"
+18:I[484,[],"$17"]
+19:I[6869,[],"IconMark"]
+:HL["/fatydm.portfolio/_next/static/css/537f3be7d83c7429.css","style"]
+:HL["/fatydm.portfolio/_next/static/css/0be597944da9e584.css","style"]
+9:X
+c:X
+c:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"study_study__H31hK","children":[["$","a",null,{"href":"/fatydm.portfolio/#omf","children":"← Mes projets"}],["$","h1",null,{"children":"OhMyFood"}],["$","p",null,{"className":"study_question__8dVOT","children":"Comment choisir son repas sur mobile avant d’arriver au restaurant ?"}],["$","div",null,{"className":"study_meta__5PvAW","children":["$undefined","HTML · CSS · Sass",[["$","a","https://fatydm.github.io/ohMyFood/",{"href":"https://fatydm.github.io/ohMyFood/","children":["Démo"," ↗"]}],["$","a","https://github.com/fatydm/ohmyfood",{"href":"https://github.com/fatydm/ohmyfood","children":["Code"," ↗"]}]]]}],["$","a",null,{"className":"study_visual__a4Fzh","href":"/fatydm.portfolio/images/projets/omf.webp","children":[["$","div",null,{"className":"ProjectVisual_frame__DqLMk","children":["$","div",null,{"className":"ProjectVisual_scene__xTUxR","data-scene":"bistrot","children":[["$","$L10",null,{"fill":true,"unoptimized":true,"alt":"","fetchPriority":"auto","src":"/fatydm.portfolio/images/decors/bistrot.webp","loading":"eager"}],["$","div",null,{"className":"ProjectVisual_screen__bSuca","children":["$","$L10",null,{"unoptimized":true,"fill":true,"src":"/fatydm.portfolio/images/projets/omf.webp","alt":"Les trois étapes et les quatre restaurants proposés par OhMyFood","loading":"eager","fetchPriority":"high"}]}]]}]}],"Voir la capture en grand ↗"]}],[["$","h2",null,{"children":"Quatre menus à intégrer sur mobile"}],"\n",["$","p",null,{"children":"À partir des maquettes Figma, j’ai intégré en HTML et Sass l’accueil et les menus de quatre restaurants. J’ai commencé par le téléphone, où il faut faire apparaître la coche de sélection d’un plat tout en gardant son prix visible."}],"\n",["$","p",null,{"children":"J’ai aussi animé les trois icônes de chargement en CSS. Avec le recul, je raccourcirais les trois secondes d’attente que j’avais prévues. Les menus sont déjà disponibles et on pourrait les consulter plus vite."}],"\n",["$","p",null,{"children":["$","a",null,{"href":"https://github.com/fatydm/ohmyfood/blob/HEAD/css/animations.css","children":"Voir les animations CSS sur GitHub"}]}]],["$","footer",null,{"children":[["$","a",null,{"href":"/fatydm.portfolio/#contact","children":"Me contacter ↗"}],["$","$L7",null,{"prefetch":false,"href":"/projets/pipelette/","children":["Projet suivant · ","Pipelette"," →"]}]]}]]}],[["$","link","0",{"rel":"stylesheet","href":"/fatydm.portfolio/_next/static/css/0be597944da9e584.css","precedence":"next"}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$9"}}]]
+d:[["children",{"s":{"n":"slug","t":"d","k":"omf","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
+a:[["children",{"s":"projets","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/fatydm.portfolio/_next/static/css/537f3be7d83c7429.css","precedence":"next"}]],["$","html",null,{"lang":"fr","className":"__variable_c1df73","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"children":[["$","h1",null,{"children":"Page introuvable"}],["$","$L7",null,{"href":"/","children":"← Retour au portfolio"}]]}],[]]}]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"OhMyFood — Étude de cas | Fatoumata Diarra"}],["$","meta","1",{"name":"description","content":"Comment choisir son repas sur mobile avant d’arriver au restaurant ?"}],["$","meta","2",{"name":"referrer","content":"no-referrer"}],["$","link","3",{"rel":"canonical","href":"https://fatydm.github.io/fatydm.portfolio/projets/omf/"}],["$","meta","4",{"property":"og:title","content":"OhMyFood — Étude de cas | Fatoumata Diarra"}],["$","meta","5",{"property":"og:description","content":"Comment choisir son repas sur mobile avant d’arriver au restaurant ?"}],["$","meta","6",{"property":"og:url","content":"https://fatydm.github.io/fatydm.portfolio/projets/omf/"}],["$","meta","7",{"property":"og:locale","content":"fr_FR"}],["$","meta","8",{"property":"og:image","content":"https://fatydm.github.io/fatydm.portfolio/images/projets/omf.webp"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"OhMyFood — Étude de cas | Fatoumata Diarra"}],["$","meta","12",{"name":"twitter:description","content":"Comment choisir son repas sur mobile avant d’arriver au restaurant ?"}],["$","meta","13",{"name":"twitter:image","content":"https://fatydm.github.io/fatydm.portfolio/images/projets/omf.webp"}],["$","link","14",{"rel":"icon","href":"/fatydm.portfolio/icon.svg?f45c69131823ff81","type":"image/svg+xml","sizes":"any"}],["$","$L19","15",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$9"}},"u":"$@1b","b":"c0ikK2FAI6DIBGC-xRSPh"}
+13:null
+9:300
+1b:true
+9:C
+e:"$undefined"
+b:"$undefined"
+8:"$undefined"
+1a:"$undefined"
+14:"$undefined"

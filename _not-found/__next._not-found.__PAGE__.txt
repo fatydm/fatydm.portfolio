@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:I[7121,[],""]
+3:I[4581,[],""]
+4:"static/chunks/500-4af1453abe7ff604.js"
+5:"static/chunks/app/not-found-3599fc60fd7b122e.js"
+6:I[8500,["500","$4","345","$5"],""]
+d:I[484,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[484,[],"$11"]
+13:"MetadataBoundary"
+14:I[484,[],"$13"]
+15:I[6869,[],"IconMark"]
+:HL["/fatydm.portfolio/_next/static/css/537f3be7d83c7429.css","style"]
+8:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"children":[["$","h1",null,{"children":"Page introuvable"}],["$","$L6",null,{"href":"/","children":"← Retour au portfolio"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$8"}}]]
+9:[["children",{"s":"_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/fatydm.portfolio/_next/static/css/537f3be7d83c7429.css","precedence":"next"}]],["$","html",null,{"lang":"fr","className":"__variable_c1df73","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","main",null,{"children":[["$","h1",null,{"children":"Page introuvable"}],["$","$L6",null,{"href":"/","children":"← Retour au portfolio"}]]}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Fatoumata Diarra — Développeuse full-stack & cheffe de projet digital"}],["$","meta","1",{"name":"description","content":"Développeuse full-stack issue du commerce, je recherche une alternance en gestion de projet digital, IA et automatisation à Paris ou en Île-de-France."}],["$","meta","2",{"name":"referrer","content":"no-referrer"}],["$","link","3",{"rel":"canonical","href":"https://fatydm.github.io/fatydm.portfolio/"}],["$","meta","4",{"property":"og:title","content":"Fatoumata Diarra — Développeuse full-stack & cheffe de projet digital"}],["$","meta","5",{"property":"og:description","content":"Développeuse full-stack issue du commerce, je recherche une alternance en gestion de projet digital, IA et automatisation à Paris ou en Île-de-France."}],["$","meta","6",{"property":"og:url","content":"https://fatydm.github.io/fatydm.portfolio/"}],["$","meta","7",{"property":"og:locale","content":"fr_FR"}],["$","meta","8",{"property":"og:image","content":"https://fatydm.github.io/fatydm.portfolio/images/fatoumata-diarra.jpg"}],["$","meta","9",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"627"}],["$","meta","12",{"property":"og:image:alt","content":"Fatoumata Diarra, développeuse full-stack et cheffe de projet digital. Je conçois, je développe, j’automatise."}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Fatoumata Diarra — Développeuse full-stack & cheffe de projet digital"}],["$","meta","16",{"name":"twitter:description","content":"Développeuse full-stack issue du commerce, je recherche une alternance en gestion de projet digital, IA et automatisation à Paris ou en Île-de-France."}],["$","meta","17",{"name":"twitter:image","content":"https://fatydm.github.io/fatydm.portfolio/images/fatoumata-diarra.jpg"}],["$","meta","18",{"name":"twitter:image:alt","content":"Fatoumata Diarra, développeuse full-stack et cheffe de projet digital. Je conçois, je développe, j’automatise."}],["$","meta","19",{"name":"twitter:image:type","content":"image/jpeg"}],["$","meta","20",{"name":"twitter:image:width","content":"1200"}],["$","meta","21",{"name":"twitter:image:height","content":"627"}],["$","link","22",{"rel":"icon","href":"/fatydm.portfolio/icon.svg?f45c69131823ff81","type":"image/svg+xml","sizes":"any"}],["$","$L15","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$8"}},"u":"$@17","b":"c0ikK2FAI6DIBGC-xRSPh"}
+f:null
+8:300
+17:true
+8:C
+a:"$undefined"
+7:"$undefined"
+16:"$undefined"
+10:"$undefined"

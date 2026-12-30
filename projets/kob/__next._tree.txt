@@ -1,0 +1,8 @@
+:HL["/fatydm.portfolio/_next/static/media/76ef3cd0f3ee3c41-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fatydm.portfolio/_next/static/media/a6a17e9103194496-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/fatydm.portfolio/_next/static/css/537f3be7d83c7429.css","style"]
+:HL["/fatydm.portfolio/_next/static/css/0be597944da9e584.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"kob","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"projets","h":262240,"c":"$Q2"}]]
+0:{"b":"c0ikK2FAI6DIBGC-xRSPh","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
